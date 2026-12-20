@@ -2,6 +2,8 @@
 
 이미지·사진·PDF·3D·CAD·압축 파일을 한 프로그램으로 보는 다목적 뷰어입니다. MyPcTools 시리즈 1호.
 
+**설명서(사용법)를 웹에서 바로 보기 : [https://agizwon.github.io/DaBoDa-Rele/](https://agizwon.github.io/DaBoDa-Rele/)** — 프로그램의 도움말과 같은 내용입니다(최신 판, 화면 그림 포함). · **Manual (Korean, with screenshots)** : [https://agizwon.github.io/DaBoDa-Rele/](https://agizwon.github.io/DaBoDa-Rele/)
+
 ## 버전 목록 (Versions)
 
 버전을 누르면 그 판의 **내려받기 표**와 바뀐 점이 나옵니다. · Click a version to open its **download table** and changelog.
@@ -76,6 +78,7 @@
 DaBoDa is a multi-purpose viewer that opens images, photos, PDF, 3D, CAD and archive files in one program. It is the first tool in the MyPcTools series. "DaBoDa" (다보다) means "see everything" in Korean.
 
 - Download : click a version in the list at the top of this page.
+- Manual : [https://agizwon.github.io/DaBoDa-Rele/](https://agizwon.github.io/DaBoDa-Rele/) (Korean with English terms and screenshots, the same as the Help inside the program, latest version)
 - Requirements : 64-bit Windows, Android (ARM64)
 - Files : installer (EXE, recommended) · portable ZIP (no install, for a USB drive) · folder ZIP (for PCs where the installer is blocked) · Android APK
 - If the download is blocked : no sign-in is needed. The program is not code-signed yet, so when the browser warns, choose **Keep → Keep anyway** (Edge) or **Keep** (Chrome) in the downloads list, and **More info → Run anyway** when "Windows protected your PC" appears. If the EXE cannot be downloaded at all, get the folder ZIP or the portable ZIP.
