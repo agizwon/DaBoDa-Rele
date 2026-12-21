@@ -10,7 +10,8 @@
 
 | 버전 (Version) | 날짜 (Date) | |
 |---|---|---|
-| [**0.3.6**](https://github.com/agizwon/DaBoDa-Rele/releases/tag/v0.3.6) | 2026-12-20 | **Latest** |
+| [**0.3.7**](https://github.com/agizwon/DaBoDa-Rele/releases/tag/v0.3.7) | 2026-12-22 | **Latest** |
+| [**0.3.6**](https://github.com/agizwon/DaBoDa-Rele/releases/tag/v0.3.6) | 2026-12-20 |  |
 | [**0.3.4**](https://github.com/agizwon/DaBoDa-Rele/releases/tag/v0.3.4) | 2026-12-19 |  |
 | [**0.3.3**](https://github.com/agizwon/DaBoDa-Rele/releases/tag/v0.3.3) | 2026-12-19 |  |
 | [**0.3.1**](https://github.com/agizwon/DaBoDa-Rele/releases/tag/v0.3.1) | 2026-12-19 |  |
