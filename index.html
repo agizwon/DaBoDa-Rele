@@ -1,6 +1,6 @@
-<!doctype html><html lang='ko'><head><meta charset='utf-8'><title>DaBoDa 설명서 Ver 0.3.6</title>
+<!doctype html><html lang='ko'><head><meta charset='utf-8'><title>DaBoDa 설명서 Ver 0.3.7</title>
 <style>body{font-family:'Malgun Gothic',sans-serif;max-width:1100px;margin:auto;padding:16px;background:#1b2740;color:#e8eefc}h1{color:#4fa3ff}h2{border-bottom:1px solid #4fa3ff;margin-top:36px}img{max-width:100%;border:1px solid #555}.call{margin:4px 0}.n{display:inline-block;background:#ff9a3c;color:#000;border-radius:50%;width:24px;height:24px;text-align:center;font-weight:bold;margin-right:6px}.tip{color:#9fb3d9;font-size:0.95em}h4{color:#ffb300;margin:14px 0 4px}ul.sum{margin:0 0 6px 18px;padding:0}ul.sum li{margin:2px 0}ul.sum li.h{list-style:none;margin:8px 0 2px -18px;font-weight:bold}</style></head><body>
-<h1>MyPcTools : DaBoDa 설명서 <small>Ver 0.3.6</small></h1>
+<h1>MyPcTools : DaBoDa 설명서 <small>Ver 0.3.7</small></h1>
 <p>다보다 : DaBoDa · DaBonDa · DaBoNyang · DaBonDaNyang — 모든 문서와 이미지를 빠르고 시원하게 다 본다</p>
 <h2>전체 기능 한눈에 (Overview)</h2>
 <h3>무엇을 볼 수 있나 — 전체 기능</h3>
@@ -225,6 +225,7 @@
 <div class='call'><span class='n'>2</span>[다른 앱으로 열기] — 원래 프로그램(한글 · 오피스 · 한컴 뷰어 등)으로 엽니다. 폰은 ↗ 아이콘</div>
 <div class='call'><span class='n'>3</span>DaBoDa 가 문서를 직접 읽은 내용 — 엑셀은 시트마다 열 이름(A B C …)과 행 번호가 붙은 표</div>
 <div class='tip'>※ 0.2.27 (PC): 이 PC 에 한글 · MS 오피스가 있으면 문서를 그 프로그램으로 PDF 로 만들어 PDF 화면에서 보여 줍니다 — 원래 모양 그대로입니다. 처음 한 번은 몇 초 걸리고(상태 줄에 "PDF 로 바꾸는 중…"), 같은 문서를 다시 열면 바로 뜹니다</div>
+<div class='tip'>※ 0.3.7: PDF 로 바꾸는 동안 다른 폴더 · 다른 파일 · 다른 화면으로 가면, 다 바뀐 뒤에도 PDF 화면이 갑자기 뜨지 않고 상태 줄에 "PDF 로 바꿨습니다 — 다시 열면 바로 보입니다"만 나옵니다. 그대로 기다리면 전처럼 PDF 화면이 뜹니다</div>
 <div class='tip'>※ 0.2.28: 그 프로그램이 없는 PC 와 폰에서는 DaBoDa 가 docx · xlsx · pptx · hwpx 를 직접 읽어 이 화면처럼 글 · 표로 보여 줍니다. 글꼴 · 색 · 그림 · 도형은 보이지 않습니다</div>
 <div class='tip'>※ 옛 한글(hwp)은 파일 안에 저장된 앞부분 미리 보기 글만 보입니다. 옛 형식 doc · xls · ppt 는 다른 앱으로 엽니다</div>
 <div class='tip'>※ 늘 다른 앱으로 열고 싶으면 설정(F12) → [한글 · 오피스 문서 보기]를 끄세요</div>
@@ -409,6 +410,7 @@
 <div class='tip'>※ KiCad 정확 보기(0.0.36): PC 에 KiCad 가 설치돼 있으면 간이 보기를 먼저 띄운 뒤 KiCad 와 똑같은 그림으로 바꿉니다. 회로도·보드는 PDF(보드는 겹친 보기 + 층마다 한 쪽), 풋프린트·심볼 라이브러리는 부품마다 그림 격자로 엽니다. K 키 또는 'KiCad 정확 보기' 버튼, 설정 > KiCad 정확 보기에서 끄거나 엔진 위치를 정합니다</div>
 <div class='tip'>※ 프로젝트 설정(.kicad_pro·.kicad_prl)은 글 보기로 엽니다. 도면 틀(테두리·표제란)과 회로도에 붙인 사진은 그리지 않습니다. 옛 .sch 형식은 지원하지 않습니다</div>
 <div class='tip'>※ KiCad 는 DaBoDa 에 들어 있지 않습니다(0.1.8 부터). 설정 → KiCad 정확 보기의 KiCad 공식 홈페이지 열기로 받아 설치하면 자동으로 찾습니다. 없어도 간이 보기로는 열립니다</div>
+<div class='tip'>※ 0.3.7: KiCad 는 프로그램을 켤 때 뒤에서 한 번 찾아 기억해 둡니다(그 전에는 설정 화면을 열 때마다 몇 초씩 멈췄습니다). 켜 둔 채로 KiCad 를 새로 깔았으면 설정 → KiCad 정확 보기의 [다시 찾기]를 누르세요</div>
 <h3>STEP·IGES 3D 부품 보기</h3>
 <img src='pages/step_view.png' alt='STEP·IGES 3D 부품 보기'>
 <div class='call'><span class='n'>1</span>STEP 파일을 열면 FreeCAD 가 뒤에서 메시로 바꿔 3D 로 보여 줍니다(처음 한 번 1~3초, 다음부터는 캐시)</div>
@@ -419,6 +421,7 @@
 <div class='tip'>※ 폴더나 파일 이름에 한글·빈칸이 있어도 열립니다(0.1.2 에서 고침 — 그전에는 변환에 실패했습니다)</div>
 <div class='tip'>※ STEP 보기는 그 PC 에 FreeCAD 가 설치돼 있어야 합니다(freecad.org, 무료). 다른 PC 에서 안 열리면 FreeCAD 설치 여부를 먼저 확인해 주세요</div>
 <div class='tip'>※ 폰에서는 STEP·FreeCAD 문서를 열 수 없습니다(FreeCAD 가 PC 용). PC 의 DaBoDa 에서 보세요</div>
+<div class='tip'>※ 0.3.7: 변환하는 동안 다른 폴더 · 다른 파일 · 다른 화면으로 가면, 다 바뀐 뒤에도 3D 화면이 갑자기 뜨지 않고 "3D 변환이 끝났습니다 — 다시 열면 바로 보입니다"만 나옵니다(다시 열면 캐시라 바로 뜹니다)</div>
 <div class='tip'>※ FreeCAD 는 DaBoDa 에 들어 있지 않습니다. 설정 → STEP·FreeCAD 문서의 FreeCAD 공식 홈페이지 열기로 받아 설치하고 다시 찾기를 누릅니다</div>
 <h3>도면 치수 재기와 PDF 내보내기</h3>
 <img src='pages/dxf_measure_pdf.png' alt='도면 치수 재기와 PDF 내보내기'>
@@ -792,7 +795,8 @@
 <div class='tip'>※ '이 PC 에 글자 인식기가 없어 읽지 못했습니다' 가 나오면 PaddleOCR 파일도, Windows 의 한국어 글자 인식도 없는 것입니다. DaBoDa 를 다시 설치하거나 Windows 설정 → 언어에서 한국어의 광학 문자 인식을 설치해 주세요</div>
 <div class='tip'>※ 사진 문서화의 DOCX(글자 읽기)는 그대로 PC 는 Windows 글자 인식, 폰은 구글 ML Kit 을 씁니다 — PaddleOCR 은 PDF 도구에만 씁니다. 폰에는 부분 읽기가 없습니다</div>
 <h2>버전별 바뀐 점 (Version history)</h2>
-<h3>0.3 판 (0.3.1 ~ 0.3.6)</h3>
+<h3>0.3 판 (0.3.1 ~ 0.3.7)</h3>
+<h4>0.3.7  ·  2026-12-22</h4><ul class='sum'><li class='h'>고친 것 (메뉴 · 보조 메뉴 전수 시험에서 찾음)</li><li>STEP · 워드 같은 문서를 열고 변환을 기다리는 사이 다른 폴더나 화면으로 가면, 변환이 끝날 때 3D · PDF 화면이 저절로 뜨던 것을 고쳤습니다. 그대로 기다리면 전처럼 열리고, 다른 곳에 있으면 "변환이 끝났습니다 — 다시 열면 바로 보입니다"만 알립니다</li><li>설정 화면을 열 때마다 화면이 4초 넘게(가끔 수십 초) 멈추던 것을 고쳤습니다. KiCad 를 찾고 판을 읽는 일을 한 번만, 켤 때 뒤에서 미리 합니다. 프로그램을 켜는 시간도 조금 줄었습니다</li><li>HEIC · RAW 같은 사진에서 QR·바코드 읽기 · 문서로 만들기를 열면 처음에 그림 칸이 비어 있던 것을 고쳤습니다(읽기가 끝나면 그림이 나옵니다)</li><li>확인 창의 크기 계산 · 목록 현재 칸 · 단축키 경고를 정리했습니다(동작은 같습니다). 다른 화면에 갔다 와도 왼쪽 패널을 다시 만들지 않습니다</li><li class='h'>시험</li><li>메뉴 · 보조 메뉴 · 단추를 하나씩 누르는 전수 시험(자동)을 더했습니다 — PC · 폰 화면 4가지에서 확인합니다</li></ul>
 <h4>0.3.6  ·  2026-12-20</h4><ul class='sum'><li class='h'>PDF → 한글 문서: 글자 인식이 PaddleOCR 한국어 인식기로 (PC)</li><li>함께 설치되는 다 바꿔 변환 도구가 0.0.45 로 바뀌었습니다. 스캔 쪽 · 그림 속 글자를 PaddleOCR 한국어 인식기로 읽습니다 — [한글로] 변환의 그림 속 글자 · 글자만(TXT) 꺼내기 · [부분 읽기] 모두</li><li>스캔 흉내 샘플 1쪽에서 맞게 읽은 글자가 49% → 74% 로 늘었습니다(다 바꿔의 스캔 문서 측정은 약 84% → 95%)</li><li>대신 읽을 때마다 인식기를 불러오느라 몇 초 더 걸립니다(부분 읽기 약 1초 → 5초)</li><li>인식기 파일이 함께 설치되어 PC 설치 파일이 약 20 MB 커졌습니다. 인터넷은 쓰지 않습니다</li><li class='h'>폰</li><li>내장 변환 엔진도 다 바꿔 0.0.45 로 바꿨습니다. 변환 결과는 그대로입니다</li><li class='h'>설명서</li><li>글자 읽기 쪽(부분 읽기 · 한글로 · 꺼내기)을 PaddleOCR 에 맞게 고치고 그림을 다시 찍었습니다. '자주 묻는 것' 에 '글자 읽기가 느리거나 틀릴 때' 쪽을 더했습니다</li></ul>
 <h4>0.3.5  ·  2026-12-20</h4><ul class='sum'><li class='h'>폰 앱이 작아졌습니다</li><li>폰에서 쓰지 않는 화면 부품(Material 말고 다른 스타일 4종 · 가상 키보드 · Lottie 등)과 개발용 디버거 부품을 앱에서 뺐습니다</li><li>앱 안의 자바 코드에서 쓰지 않는 부분을 덜어 냈습니다(R8)</li><li>기능은 그대로입니다. PC 판은 판 번호만 바뀌었습니다</li><li class='h'>빌드할 때 스스로 확인</li><li>시작할 때 불러오는 라이브러리가 모두 들어 있는지, 이름으로 부르는 자바 코드가 남아 있는지 빌드마다 확인합니다 — 빠졌으면 빌드를 멈춥니다</li></ul>
 <h4>0.3.4  ·  2026-12-19</h4><ul class='sum'><li class='h'>PC 설치 묶음이 절반 아래로 작아졌습니다</li><li>PC 판 묶음에서 폰 설치 파일(APK)과 폰 연결 도구(adb)를 뺐습니다 — 폰의 DaBoDa 는 구글 플레이에서 받습니다</li><li>VC++ 런타임 설치 파일 대신 필요한 DLL 만 프로그램 옆에 넣었습니다 — 런타임이 없는 PC 에서도 포터블이 바로 켜집니다</li><li>소프트웨어 OpenGL 을 빼고, PDF 그리기 라이브러리를 한 벌만 싣습니다. 실행 파일도 더 작게 만들었습니다</li><li class='h'>"폰에서 받기" 화면</li><li>메뉴 도구 → 폰에서 받기(또는 도구 줄의 폰 단추): 구글 플레이 주소 두 개를 QR 그림으로 보여 줍니다 — 폰 카메라로 찍으면 됩니다</li><li>① 테스트 참여(처음 한 번 — 테스터로 등록된 구글 계정만) ② 앱 받기. 주소 복사 · 브라우저로 열기 단추</li><li>예전의 USB 설치(개발자 옵션 · USB 디버깅 7단계)는 없앴습니다. USB 로 설치했던 폰은 서명이 달라, 폰의 DaBoDa 를 지운 뒤 구글 플레이에서 설치해 주세요</li></ul>
