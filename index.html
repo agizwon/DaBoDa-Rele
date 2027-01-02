@@ -1,6 +1,6 @@
-<!doctype html><html lang='ko'><head><meta charset='utf-8'><title>DaBoDa 설명서 Ver 0.3.8</title>
+<!doctype html><html lang='ko'><head><meta charset='utf-8'><title>DaBoDa 설명서 Ver 0.3.9</title>
 <style>body{font-family:'Malgun Gothic',sans-serif;max-width:1100px;margin:auto;padding:16px;background:#1b2740;color:#e8eefc}h1{color:#4fa3ff}h2{border-bottom:1px solid #4fa3ff;margin-top:36px}img{max-width:100%;border:1px solid #555}.call{margin:4px 0}.n{display:inline-block;background:#ff9a3c;color:#000;border-radius:50%;width:24px;height:24px;text-align:center;font-weight:bold;margin-right:6px}.tip{color:#9fb3d9;font-size:0.95em}h4{color:#ffb300;margin:14px 0 4px}ul.sum{margin:0 0 6px 18px;padding:0}ul.sum li{margin:2px 0}ul.sum li.h{list-style:none;margin:8px 0 2px -18px;font-weight:bold}</style></head><body>
-<h1>MyPcTools : DaBoDa 설명서 <small>Ver 0.3.8</small></h1>
+<h1>MyPcTools : DaBoDa 설명서 <small>Ver 0.3.9</small></h1>
 <p>다보다 : DaBoDa · DaBonDa · DaBoNyang · DaBonDaNyang — 모든 문서와 이미지를 빠르고 시원하게 다 본다</p>
 <h2>전체 기능 한눈에 (Overview)</h2>
 <h3>무엇을 볼 수 있나 — 전체 기능</h3>
@@ -287,7 +287,7 @@
 <div class='tip'>※ 주석·암호·쪽 편집은 다음 단계에서 추가됩니다</div>
 <h3>3D 파일 보기 (STL·OBJ·PLY·glTF)</h3>
 <img src='pages/mesh_view.png' alt='3D 파일 보기 (STL·OBJ·PLY·glTF)'>
-<div class='call'><span class='n'>1</span>왼쪽 버튼으로 끌면 돌아가고, 휠로 가까이·멀리 봅니다</div>
+<div class='call'><span class='n'>1</span>왼쪽 버튼으로 끌면 돌아가고, 오른쪽(또는 가운데) 버튼으로 끌면 옮겨지고, 휠로 가까이·멀리 봅니다</div>
 <div class='call'><span class='n'>2</span>와이어 = 선만 보기 (W 키)</div>
 <div class='call'><span class='n'>3</span>자동 회전을 멈추거나 다시 켭니다 (Space)</div>
 <div class='call'><span class='n'>4</span>처음 보기로 되돌립니다 (9)</div>
@@ -425,7 +425,8 @@
 <div class='call'><span class='n'>2</span>부품 크기(가로×세로×높이)와 삼각형 수</div>
 <div class='call'><span class='n'>3</span>'FreeCAD 로 열기' 를 누르면 치수 측정·편집을 FreeCAD 에서 할 수 있습니다</div>
 <div class='tip'>※ FreeCAD 1.x 가 C:\CAD\FreeCAD-1.1 에 있어야 합니다. 다른 곳이면 환경변수 DABODA_FREECAD 에 폴더를 적어 주세요</div>
-<div class='tip'>※ 왼쪽 드래그 = 회전, 휠 = 확대, W = 와이어, Space = 자동 회전</div>
+<div class='tip'>※ 왼쪽 드래그 = 회전, 오른쪽(또는 가운데) 드래그 = 옮기기, 휠 = 확대, W = 와이어, Space = 자동 회전, 9 · Home = 처음 보기</div>
+<div class='tip'>※ 0.3.9: 오른쪽 버튼으로 끌어 모델을 옮길 수 있습니다(전에는 Ctrl + 왼쪽 드래그로만 옮겨졌습니다 — 이것도 그대로 됩니다). [처음 보기]를 누르면 옮긴 자리도 처음으로 돌아옵니다</div>
 <div class='tip'>※ 폴더나 파일 이름에 한글·빈칸이 있어도 열립니다(0.1.2 에서 고침 — 그전에는 변환에 실패했습니다)</div>
 <div class='tip'>※ STEP 보기는 그 PC 에 FreeCAD 가 설치돼 있어야 합니다(freecad.org, 무료). 다른 PC 에서 안 열리면 FreeCAD 설치 여부를 먼저 확인해 주세요</div>
 <div class='tip'>※ 폰에서는 STEP·FreeCAD 문서를 열 수 없습니다(FreeCAD 가 PC 용). PC 의 DaBoDa 에서 보세요</div>
@@ -804,8 +805,9 @@
 <div class='tip'>※ '이 PC 에 글자 인식기가 없어 읽지 못했습니다' 가 나오면 PaddleOCR 파일도, Windows 의 한국어 글자 인식도 없는 것입니다. DaBoDa 를 다시 설치하거나 Windows 설정 → 언어에서 한국어의 광학 문자 인식을 설치해 주세요</div>
 <div class='tip'>※ 사진 문서화의 DOCX(글자 읽기)는 그대로 PC 는 Windows 글자 인식, 폰은 구글 ML Kit 을 씁니다 — PaddleOCR 은 PDF 도구에만 씁니다. 폰에는 부분 읽기가 없습니다</div>
 <h2>버전별 바뀐 점 (Version history)</h2>
-<h3>0.3 판 (0.3.1 ~ 0.3.8)</h3>
-<h4>0.3.8  ·  2026-12-29</h4><ul class='sum'><li class='h'>카메라: 사진 · QR 모드 (의견 "QR 보기도 있지만 사진도 찍을 수 있게")</li><li>카메라 화면의 둥근 셔터 바로 위에 [사진] [QR·바코드] 전환을 두었습니다. 사진 모드는 겨냥 틀 · 실시간 읽기 없이 찍기만 하고, QR·바코드 모드는 비추면 바로 읽습니다(이 모드에서도 찍을 수 있습니다)</li><li>카메라는 사진 모드로 열립니다. QR·바코드 모드로 바꾸면 다음에도 그 모드로 열립니다. 위쪽의 [실시간 읽기] 단추는 이 전환으로 바뀌었습니다(L 키는 그대로 두 모드를 바꿉니다)</li><li>폰의 메뉴(≡)에서 이름 없는 카메라 아이콘을 빼고 "카메라 — 사진 · QR·바코드" 한 줄로 두었습니다</li><li>찍은 사진은 전처럼 PC 는 사진 폴더 아래 DaBoDa, 폰은 DCIM/DaBoDa 에 저장되고 [보기] · [QR·바코드] · [문서로 만들기]로 보낼 수 있습니다</li></ul>
+<h3>0.3 판 (0.3.1 ~ 0.3.9)</h3>
+<h4>0.3.9  ·  2027-01-01</h4><ul class='sum'><li class='h'>3D · STEP 보기: 오른쪽 버튼으로 끌어 옮기기 (의견 "STEP 보기에서 오른쪽 마우스 이동이 안 된다")</li><li>3D 화면에서 마우스 오른쪽(또는 가운데) 버튼으로 끌면 모델이 마우스를 따라 옮겨집니다. 전에는 Ctrl + 왼쪽 드래그로만 옮겨졌습니다(이것도 그대로 됩니다)</li><li>왼쪽 드래그 = 돌리기, 휠 = 가까이 · 멀리는 전과 같습니다. 옮긴 뒤에도 모델 가운데를 중심으로 돕니다</li><li>[처음 보기](9 · Home)를 누르면 옮긴 자리도 처음으로 돌아옵니다. 전에는 Ctrl + 왼쪽 드래그 · 두 손가락으로 옮긴 자리가 돌아오지 않았습니다</li></ul>
+<h4>0.3.8  ·  2026-12-30</h4><ul class='sum'><li class='h'>카메라: 사진 · QR 모드 (의견 "QR 보기도 있지만 사진도 찍을 수 있게")</li><li>카메라 화면의 둥근 셔터 바로 위에 [사진] [QR·바코드] 전환을 두었습니다. 사진 모드는 겨냥 틀 · 실시간 읽기 없이 찍기만 하고, QR·바코드 모드는 비추면 바로 읽습니다(이 모드에서도 찍을 수 있습니다)</li><li>카메라는 사진 모드로 열립니다. QR·바코드 모드로 바꾸면 다음에도 그 모드로 열립니다. 위쪽의 [실시간 읽기] 단추는 이 전환으로 바뀌었습니다(L 키는 그대로 두 모드를 바꿉니다)</li><li>폰의 메뉴(≡)에서 이름 없는 카메라 아이콘을 빼고 "카메라 — 사진 · QR·바코드" 한 줄로 두었습니다</li><li>찍은 사진은 전처럼 PC 는 사진 폴더 아래 DaBoDa, 폰은 DCIM/DaBoDa 에 저장되고 [보기] · [QR·바코드] · [문서로 만들기]로 보낼 수 있습니다</li></ul>
 <h4>0.3.7  ·  2026-12-22</h4><ul class='sum'><li class='h'>고친 것 (메뉴 · 보조 메뉴 전수 시험에서 찾음)</li><li>STEP · 워드 같은 문서를 열고 변환을 기다리는 사이 다른 폴더나 화면으로 가면, 변환이 끝날 때 3D · PDF 화면이 저절로 뜨던 것을 고쳤습니다. 그대로 기다리면 전처럼 열리고, 다른 곳에 있으면 "변환이 끝났습니다 — 다시 열면 바로 보입니다"만 알립니다</li><li>설정 화면을 열 때마다 화면이 4초 넘게(가끔 수십 초) 멈추던 것을 고쳤습니다. KiCad 를 찾고 판을 읽는 일을 한 번만, 켤 때 뒤에서 미리 합니다. 프로그램을 켜는 시간도 조금 줄었습니다</li><li>HEIC · RAW 같은 사진에서 QR·바코드 읽기 · 문서로 만들기를 열면 처음에 그림 칸이 비어 있던 것을 고쳤습니다(읽기가 끝나면 그림이 나옵니다)</li><li>확인 창의 크기 계산 · 목록 현재 칸 · 단축키 경고를 정리했습니다(동작은 같습니다). 다른 화면에 갔다 와도 왼쪽 패널을 다시 만들지 않습니다</li><li>폰을 펼친 화면에서 왼쪽 패널이 폴더를 견줄 때 나던 오류를 고쳤습니다. 바코드 [기록 지우기] 창의 크기 경고도 정리했습니다</li><li class='h'>시험</li><li>메뉴 · 보조 메뉴 · 단추를 하나씩 누르는 전수 시험(자동)을 더했습니다 — PC · 폰 화면 4가지에서 확인합니다</li><li>실제 갤럭시 폴드3(펼친 화면)와 폴드3 · 노트9 에뮬레이터에서 확인했습니다</li></ul>
 <h4>0.3.6  ·  2026-12-20</h4><ul class='sum'><li class='h'>PDF → 한글 문서: 글자 인식이 PaddleOCR 한국어 인식기로 (PC)</li><li>함께 설치되는 다 바꿔 변환 도구가 0.0.45 로 바뀌었습니다. 스캔 쪽 · 그림 속 글자를 PaddleOCR 한국어 인식기로 읽습니다 — [한글로] 변환의 그림 속 글자 · 글자만(TXT) 꺼내기 · [부분 읽기] 모두</li><li>스캔 흉내 샘플 1쪽에서 맞게 읽은 글자가 49% → 74% 로 늘었습니다(다 바꿔의 스캔 문서 측정은 약 84% → 95%)</li><li>대신 읽을 때마다 인식기를 불러오느라 몇 초 더 걸립니다(부분 읽기 약 1초 → 5초)</li><li>인식기 파일이 함께 설치되어 PC 설치 파일이 약 20 MB 커졌습니다. 인터넷은 쓰지 않습니다</li><li class='h'>폰</li><li>내장 변환 엔진도 다 바꿔 0.0.45 로 바꿨습니다. 변환 결과는 그대로입니다</li><li class='h'>설명서</li><li>글자 읽기 쪽(부분 읽기 · 한글로 · 꺼내기)을 PaddleOCR 에 맞게 고치고 그림을 다시 찍었습니다. '자주 묻는 것' 에 '글자 읽기가 느리거나 틀릴 때' 쪽을 더했습니다</li></ul>
 <h4>0.3.5  ·  2026-12-20</h4><ul class='sum'><li class='h'>폰 앱이 작아졌습니다</li><li>폰에서 쓰지 않는 화면 부품(Material 말고 다른 스타일 4종 · 가상 키보드 · Lottie 등)과 개발용 디버거 부품을 앱에서 뺐습니다</li><li>앱 안의 자바 코드에서 쓰지 않는 부분을 덜어 냈습니다(R8)</li><li>기능은 그대로입니다. PC 판은 판 번호만 바뀌었습니다</li><li class='h'>빌드할 때 스스로 확인</li><li>시작할 때 불러오는 라이브러리가 모두 들어 있는지, 이름으로 부르는 자바 코드가 남아 있는지 빌드마다 확인합니다 — 빠졌으면 빌드를 멈춥니다</li></ul>
